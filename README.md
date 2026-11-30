@@ -1,1 +1,64 @@
-IyBSZWFsLVRpbWUgRW1vdGlvbiBEZXRlY3Rpb24KCiFbUHl0aG9uXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL1B5dGhvbi0zLngtYmx1ZT9sb2dvPXB5dGhvbiZsb2dvQ29sb3I9d2hpdGUpCiFbVGVuc29yRmxvd10oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9UZW5zb3JGbG93LUtlcmFzLW9yYW5nZT9sb2dvPXRlbnNvcmZsb3cmbG9nb0NvbG9yPXdoaXRlKQohW09wZW5DVl0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9PcGVuQ1YtQ29tcHV0ZXIlMjBWaXNpb24tZ3JlZW4/bG9nbz1vcGVuY3YmbG9nb0NvbG9yPXdoaXRlKQoKQSBkZWVwLWxlYXJuaW5nIHByb2plY3QgdGhhdCBkZXRlY3RzIGh1bWFuIGZhY2VzIGluIHJlYWwgdGltZSBhbmQgY2xhc3NpZmllcyB0aGVpciBmYWNpYWwgZXhwcmVzc2lvbnMgaW50byBlbW90aW9uIGNhdGVnb3JpZXMg4oCUIGJ1aWx0IHdpdGggYSAqKkNvbnZvbHV0aW9uYWwgTmV1cmFsIE5ldHdvcmsgKENOTikqKiB0cmFpbmVkIGluIEtlcmFzL1RlbnNvckZsb3csIHdpdGggKipPcGVuQ1YqKiBoYW5kbGluZyBmYWNlIGRldGVjdGlvbiBhbmQgdGhlIGxpdmUgY2FtZXJhIHBpcGVsaW5lLgoKIyMg8J+noCBIb3cgSXQgV29ya3MKCmBgYApXZWJjYW0gZnJhbWUg4oaSIEhhYXIgQ2FzY2FkZSBmYWNlIGRldGVjdGlvbiDihpIgZmFjZSBjcm9wICsgcHJlcHJvY2VzcwogICAgICAgICAgICAg4oaSIENOTiBtb2RlbCAoLmg1KSDihpIgZW1vdGlvbiBsYWJlbCBvdmVybGFpZCBpbiByZWFsIHRpbWUKYGBgCgoxLiAqKkZhY2UgZGV0ZWN0aW9uKiog4oCUIE9wZW5DVidzIGBoYWFyY2FzY2FkZV9mcm9udGFsZmFjZV9kZWZhdWx0LnhtbGAgbG9jYXRlcyBmYWNlcyBpbiBlYWNoIGZyYW1lCjIuICoqUHJlcHJvY2Vzc2luZyoqIOKAlCB0aGUgZmFjZSByZWdpb24gaXMgY3JvcHBlZCwgcmVzaXplZCBhbmQgbm9ybWFsaXplZCB0byB0aGUgbW9kZWwncyBpbnB1dCBzaGFwZQozLiAqKkNsYXNzaWZpY2F0aW9uKiog4oCUIHRoZSB0cmFpbmVkIENOTiAoYEVtb3Rpb25fZGV0ZWN0aW9uX21vZGVsX25ldy5oNWApIHByZWRpY3RzIHRoZSBlbW90aW9uIChoYXBweSwgc2FkLCBhbmdyeSwgbmV1dHJhbCwgc3VycHJpc2VkLCBhbmQgbW9yZSkKNC4gKipEaXNwbGF5Kiog4oCUIHRoZSBwcmVkaWN0ZWQgbGFiZWwgaXMgZHJhd24gb24gdGhlIGxpdmUgdmlkZW8gZmVlZAoKIyMg8J+TgSBSZXBvc2l0b3J5IENvbnRlbnRzCgp8IEZpbGUgfCBQdXJwb3NlIHwKfCAtLS0gfCAtLS0gfAp8IGBEZXRlY3Rpb24uaXB5bmJgIHwgUmVhbC10aW1lIGluZmVyZW5jZSDigJQgd2ViY2FtIGZlZWQg4oaSIGxpdmUgZW1vdGlvbiBwcmVkaWN0aW9ucyB8CnwgYE1vZGVsX1RyYWluaW5nKEVtb3Rpb24pLmlweW5iYCB8IENOTiBhcmNoaXRlY3R1cmUsIHRyYWluaW5nIGFuZCBldmFsdWF0aW9uIHwKfCBgRW1vdGlvbiBaaXAuaXB5bmJgIHwgRGF0YXNldCBwcmVwYXJhdGlvbiAvIGV4dHJhY3Rpb24gfAp8IGBFbW90aW9uX2RldGVjdGlvbl9tb2RlbF9uZXcuaDVgIHwgVHJhaW5lZCBtb2RlbCB3ZWlnaHRzIChLZXJhcykgfAp8IGBoYWFyY2FzY2FkZV9mcm9udGFsZmFjZV9kZWZhdWx0LnhtbGAgfCBPcGVuQ1YgcHJlLXRyYWluZWQgZmFjZSBkZXRlY3RvciB8CnwgYERhdGEvaW1hZ2VzLnBgLCBgRGF0YS9sYWJlbHMucGAgfCBQaWNrbGVkIGltYWdlIGRhdGFzZXQgYW5kIGxhYmVscyB8CgojIyDwn5ug77iPIFRlY2ggU3RhY2sKCi0gKipQeXRob24qKiDigJQgY29yZSBsYW5ndWFnZQotICoqVGVuc29yRmxvdyAvIEtlcmFzKiog4oCUIENOTiBtb2RlbCBkZXNpZ24gYW5kIHRyYWluaW5nCi0gKipPcGVuQ1YqKiDigJQgZmFjZSBkZXRlY3Rpb24gYW5kIHJlYWwtdGltZSB2aWRlbyBwcm9jZXNzaW5nCi0gKipOdW1QeSoqIOKAlCBhcnJheSBoYW5kbGluZyBhbmQgcHJlcHJvY2Vzc2luZwotICoqSnVweXRlciBOb3RlYm9vayoqIOKAlCBleHBlcmltZW50YXRpb24gYW5kIHRyYWluaW5nIHdvcmtmbG93CgojIyDwn5qAIEdldHRpbmcgU3RhcnRlZAoKYGBgYmFzaApnaXQgY2xvbmUgaHR0cHM6Ly9naXRodWIuY29tL3ByYXNhZGt1bWFyMTMvUmVhbC1UaW1lLUVtb3Rpb24tRGV0ZWN0aW9uLmdpdApjZCBSZWFsLVRpbWUtRW1vdGlvbi1EZXRlY3Rpb24KcGlwIGluc3RhbGwgdGVuc29yZmxvdyBvcGVuY3YtcHl0aG9uIG51bXB5IGp1cHl0ZXIKYGBgCgpUaGVuIG9wZW4gYERldGVjdGlvbi5pcHluYmAgaW4gSnVweXRlciBhbmQgcnVuIHRoZSBjZWxscyDigJQgYWxsb3cgd2ViY2FtIGFjY2VzcyB3aGVuIHByb21wdGVkLgoKVG8gcmV0cmFpbiB0aGUgbW9kZWwgeW91cnNlbGYsIGZvbGxvdyBgTW9kZWxfVHJhaW5pbmcoRW1vdGlvbikuaXB5bmJgIGVuZCB0byBlbmQuCgojIyDwn5StIEZ1dHVyZSBJbXByb3ZlbWVudHMKCi0gTGFyZ2VyLCBhdWdtZW50ZWQgdHJhaW5pbmcgZGF0YXNldCBmb3IgaGlnaGVyIGFjY3VyYWN5Ci0gVHJhbnNmZXIgbGVhcm5pbmcgd2l0aCBhIHByZS10cmFpbmVkIGJhY2tib25lIChlLmcuIE1vYmlsZU5ldCAvIFJlc05ldCkKLSBFbW90aW9uIGNvbmZpZGVuY2Ugc2NvcmVzIGFuZCBzbW9vdGhpbmcgYWNyb3NzIGZyYW1lcwotIEV4cG9ydCB0byBPTk5YIC8gVEZMaXRlIGZvciBsaWdodHdlaWdodCBkZXBsb3ltZW50CgojIyDwn5Go4oCN8J+SuyBBdXRob3IKCioqUHJhc2FkIEt1bWFyIFByYWRoYW4qKiDigJQgQ1NFIChBSSAmIE1MKSB1bmRlcmdyYWR1YXRlIGF0IEdJVEEgQXV0b25vbW91cyBDb2xsZWdlLCBCaHViYW5lc3dhci4KCi0gR2l0SHViOiBbQHByYXNhZGt1bWFyMTNdKGh0dHBzOi8vZ2l0aHViLmNvbS9wcmFzYWRrdW1hcjEzKQotIExpbmtlZEluOiBbcHJhc2FkLWt1bWFyXShodHRwczovL3d3dy5saW5rZWRpbi5jb20vaW4vcHJhc2FkLWt1bWFyLWI0N2JiNzM3OCkK
+# Real-Time Emotion Detection
+
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-Keras-orange?logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-green?logo=opencv&logoColor=white)
+
+A deep-learning project that detects human faces in real time and classifies their facial expressions into emotion categories — built with a **Convolutional Neural Network (CNN)** trained in Keras/TensorFlow, with **OpenCV** handling face detection and the live camera pipeline.
+
+## 🧠 How It Works
+
+```
+Webcam frame → Haar Cascade face detection → face crop + preprocess
+             → CNN model (.h5) → emotion label overlaid in real time
+```
+
+1. **Face detection** — OpenCV's `haarcascade_frontalface_default.xml` locates faces in each frame
+2. **Preprocessing** — the face region is cropped, resized and normalized to the model's input shape
+3. **Classification** — the trained CNN (`Emotion_detection_model_new.h5`) predicts the emotion (happy, sad, angry, neutral, surprised, and more)
+4. **Display** — the predicted label is drawn on the live video feed
+
+## 📁 Repository Contents
+
+| File | Purpose |
+| --- | --- |
+| `Detection.ipynb` | Real-time inference — webcam feed → live emotion predictions |
+| `Model_Training(Emotion).ipynb` | CNN architecture, training and evaluation |
+| `Emotion Zip.ipynb` | Dataset preparation / extraction |
+| `Emotion_detection_model_new.h5` | Trained model weights (Keras) |
+| `haarcascade_frontalface_default.xml` | OpenCV pre-trained face detector |
+| `Data/images.p`, `Data/labels.p` | Pickled image dataset and labels |
+
+## 🛠️ Tech Stack
+
+- **Python** — core language
+- **TensorFlow / Keras** — CNN model design and training
+- **OpenCV** — face detection and real-time video processing
+- **NumPy** — array handling and preprocessing
+- **Jupyter Notebook** — experimentation and training workflow
+
+## 🚀 Getting Started
+
+```bash
+git clone https://github.com/prasadkumar13/Real-Time-Emotion-Detection.git
+cd Real-Time-Emotion-Detection
+pip install tensorflow opencv-python numpy jupyter
+```
+
+Then open `Detection.ipynb` in Jupyter and run the cells — allow webcam access when prompted.
+
+To retrain the model yourself, follow `Model_Training(Emotion).ipynb` end to end.
+
+## 🔭 Future Improvements
+
+- Larger, augmented training dataset for higher accuracy
+- Transfer learning with a pre-trained backbone (e.g. MobileNet / ResNet)
+- Emotion confidence scores and smoothing across frames
+- Export to ONNX / TFLite for lightweight deployment
+
+## 👨‍💻 Author
+
+**Prasad Kumar Pradhan** — CSE (AI & ML) undergraduate at GITA Autonomous College, Bhubaneswar.
+
+- GitHub: [@prasadkumar13](https://github.com/prasadkumar13)
+- LinkedIn: [prasad-kumar](https://www.linkedin.com/in/prasad-kumar-b47bb7378)
